@@ -1,10 +1,10 @@
 ## Hi, I'm Joshua Farara 👋  
 
-Welcome to my GitHub profile! I'm a dedicated software developer and educator passionate about web development, data analytics, and fostering a deeper understanding of technology.  
+Welcome to my GitHub profile! I'm a dedicated software developer and educator passionate about Java, software development, data analytics, and fostering a deeper understanding of technology.  
 
 ### 🌟 About Me  
 
-- 🎓 **Educator & Developer** – As a Visiting Instructor in Computer Science, I enjoy guiding students through foundational programming concepts and inspiring them to think critically about problem-solving.  
+- 🎓 **Educator & Developer** – As a Lecturer of Computer Science, I enjoy guiding students through foundational programming concepts and inspiring them to think critically about problem-solving.  
 - 💻 **Full-Stack Development** – Proficient in technologies like Flask, Django, and modern front-end frameworks, building scalable and responsive web applications.  
 - 📊 **Data Analytics Enthusiast** – Experienced in leveraging Python libraries (Pandas, NumPy, Matplotlib) to drive insights and data-driven decision-making.  
 - 🌐 **Web Technologies Expert** – Skilled in WordPress development, domain management, and enhancing user experiences with Elementor and custom solutions.  
