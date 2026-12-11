@@ -60,26 +60,8 @@ Also: SQLAlchemy, Matplotlib, Elementor, REST APIs, JWT authentication, MVC, and
 
 ## 📌 Featured Projects
 
-### 🧔🏾 Barbers4Lyf
-**Full-stack web app** · Django · React · TypeScript · MySQL · Docker
-
-A barbershop-focused educational platform that helps aspiring barbers prepare for the Master Barber Exam.
-
-- Full-stack architecture with a Django backend and React frontend
-- Learning features including flashcards, quizzes, notes, tutorials, and blog content
-- Relational data, JWT authentication, and containerized development with Docker
-
-### 📊 KaggleWorld
-**Data science & web development** · Python · Flask · SQLite · Pandas
-
-An interactive data science platform connecting dataset exploration, analysis, and reproducible workflows.
-
-- Flask app for presenting data-driven projects and interactive dashboards
-- Exploratory data analysis and visualization of public datasets
-- Reusable tooling for dataset downloads and Jupyter Notebook template generation
-
-### 🎓 Ice Breaker Program GUI
-**Desktop application** · Java · JavaFX · Maven
+### 🎓 Instructor Engagement Learning Platform GUI
+**Desktop application** · Java · JavaFX · Maven · SpringBoot · Java/TypeScript · Docker
 
 A desktop application concept to support classroom engagement and instructional activities.
 
@@ -91,6 +73,24 @@ A desktop application concept to support classroom engagement and instructional 
 **Robotics** · ROS 2 (Foxy) · Docker devcontainers · Python
 
 Research on the Unitree G1 humanoid platform, with a reproducible development environment, robot networking, and custom control code.
+
+### 📊 KaggleWorld
+**Data science & web development** · Python · Flask · SQLite · Pandas
+
+An interactive data science platform connecting dataset exploration, analysis, and reproducible workflows.
+
+- Flask app for presenting data-driven projects and interactive dashboards
+- Exploratory data analysis and visualization of public datasets
+- Reusable tooling for dataset downloads and Jupyter Notebook template generation
+
+### 🧔🏾 Barbers4Lyf
+**Full-stack web app** · Django · React · TypeScript · MySQL · Docker
+
+A barbershop-focused educational platform that helps aspiring barbers prepare for the Master Barber Exam.
+
+- Full-stack architecture with a Django backend and React frontend
+- Learning features including flashcards, quizzes, notes, tutorials, and blog content
+- Relational data, JWT authentication, and containerized development with Docker
 
 ---
 
